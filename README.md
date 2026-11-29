@@ -133,4 +133,4 @@ In `animated-ascii.js` you can also change:
 
 ## License
 
-[MIT](LICENSE): free to use, change and share.
+: free to use, change and share.
